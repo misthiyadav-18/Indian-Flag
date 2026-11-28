@@ -1,0 +1,18 @@
+.height{
+    height: 200px;
+    border: 1px;
+}
+#saffron{
+    background-color: rgb(255, 96, 39);
+}
+#white{
+    background-color: white;
+}
+#green{
+    background-color: green;
+}
+#img{
+    margin-left: 43%;
+    height: 200px;
+    width: 200px;
+}
